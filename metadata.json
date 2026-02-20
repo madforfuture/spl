@@ -1,0 +1,5 @@
+{
+  "name": "IPL Auction - Build Your Dream Team",
+  "description": "A full-stack style auction simulation for college events. Features admin controls, real-time bidding simulation, team management, and AI-powered team analysis.",
+  "requestFramePermissions": []
+}
